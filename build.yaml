@@ -1,0 +1,8 @@
+
+targets:
+  $default:
+    builders:
+      hive_generator|hive_generator:
+        options:
+          generate_for:
+            - lib/utils/m3u8_download/m3u8_download_record.dart
